@@ -33,3 +33,4 @@ use the editor.
 - All contract DB access goes through server functions in src/lib/contracts.functions.ts using the admin client; the table has no anon/authenticated grants. Why: no sign-in yet, students reach rows only via unguessable sign_token.
 - Email sending uses Resend via RESEND_API_KEY when set, otherwise the UI shows a copyable link + mailto. Why: user wants a free provider.
 - PDF export uses window.print with .contract-doc print CSS. Why: free, no server dependency.
+- ContractDocument renders trusted DOCX-imported HTML and CSS through an escaping placeholder renderer; regenerate imports with scripts/import-contract-documents.py. Why: preserve source wording and formatting across the editor, signing page, and print output without duplicated hand-written templates.

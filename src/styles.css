@@ -8,6 +8,7 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@import "./contract-documents.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -117,12 +118,38 @@
 @utility shadow-doc { box-shadow: 0 20px 50px -20px color-mix(in oklab, var(--primary) 25%, transparent), 0 2px 6px oklch(0 0 0 / 6%); }
 @utility bg-hero { background: linear-gradient(135deg, var(--primary), var(--primary-glow)); }
 
+/* The agreement keeps the uploaded Word document's typography and colors. */
+.contract-doc {
+  width: 100%;
+  max-width: 816px;
+  margin: 0 auto;
+  padding: 49.333px 65.333px 46.667px;
+  background: var(--card);
+  color: var(--source-ink-1e293b);
+  font-family: Arial, sans-serif;
+  font-size: 10pt;
+  line-height: 1.1167;
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+}
+.contract-doc .source-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.contract-doc .source-table tr { break-inside: avoid; }
+.contract-doc .source-variable { background: var(--source-ink-ffff00, var(--highlight)); }
+.contract-doc .source-signature { white-space: pre-wrap; }
+.contract-doc .source-signature:empty { display: none; }
+.contract-doc .source-page-footer { margin-top: 18pt; }
+@media (max-width: 600px) {
+  .contract-doc { padding: 28px 20px; }
+}
+
 @media print {
-  @page { margin: 12mm; }
+  @page { size: letter; margin: 13.05mm 17.29mm 12.35mm; }
   body * { visibility: hidden; }
   .contract-doc, .contract-doc * { visibility: visible; }
   .contract-doc { position: absolute; left: 0; top: 0; box-shadow: none !important; max-width: none; padding: 0; }
   .bg-highlight { background: transparent !important; }
+  .contract-doc { width: 100%; font-family: Arial, sans-serif; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .contract-doc .source-variable { background: var(--source-ink-ffff00); }
 }
 
 @layer base {
