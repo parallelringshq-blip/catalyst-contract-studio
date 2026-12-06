@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Contracts app
+- All contract DB access goes through server functions in src/lib/contracts.functions.ts using the admin client; the table has no anon/authenticated grants. Why: no sign-in yet, students reach rows only via unguessable sign_token.
+- Email sending uses Resend via RESEND_API_KEY when set, otherwise the UI shows a copyable link + mailto. Why: user wants a free provider.
+- PDF export uses window.print with .contract-doc print CSS. Why: free, no server dependency.
