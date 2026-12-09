@@ -20,4 +20,31 @@ describe("contract field substitution", () => {
     expect(result).toContain("2026-12-07");
     expect(result).toContain("Ali Khan");
   });
+  it("imports the new Growth Catalyst full-payment wording and fixed guarantee", () => {
+    const result = renderContractDocument("growth-full", { ProgramDuration: "3 months" });
+    expect(result).toContain("Growth Catalyst Plan — Full Advance Payment");
+    expect(result).toContain("1 client guaranteed");
+    expect(result).toContain("TOTAL PLAN PRICE");
+    expect(result).toContain("3 months");
+    expect(result).not.toContain("{{ProgramDuration}}");
+  });
+  it("imports the new Business Catalyst installment terms and fills every payment field", () => {
+    const result = renderContractDocument("business-plans", {
+      PaymentPlan: "3 monthly installments",
+      InstallmentAmount: "Rs 20,000",
+      NumberOfInstallments: "3",
+      InstallmentDueDates: "1 Jan, 1 Feb, 1 Mar",
+    });
+    expect(result).toContain("Business Catalyst Plan — Payment Plans Available");
+    expect(result).toContain("20+ proven closing results and deal breakdowns to learn from");
+    expect(result).toContain("I will pay every installment on time.");
+    expect(result).toContain("3 monthly installments");
+    expect(result).toContain("Rs 20,000");
+    expect(result).toContain("1 Jan, 1 Feb, 1 Mar");
+  });
+  it("fills the single-brace guarantee placeholder in the original Growth Catalyst document", () => {
+    const result = renderContractDocument("growth", { GuaranteeDetails: "1 client guaranteed" });
+    expect(result).not.toContain("{GuaranteeDetails}");
+    expect(result).toContain("1 client guaranteed");
+  });
 });

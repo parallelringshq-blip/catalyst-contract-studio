@@ -12,6 +12,7 @@ NS = {'w': W[1:-1], 'wp': 'http://schemas.openxmlformats.org/drawingml/2006/word
 ROOT = Path(__file__).resolve().parent.parent
 styles = {}
 colors = {'source-ink-ffff00': '#FFFF00'}
+current_logo = '__CONTRACT_LOGO__'
 
 def value(el, path, key='val', default=None):
     child = el.find(path, NS) if el is not None else None
@@ -47,6 +48,7 @@ def paragraph(p):
             if spacing.get(W+attr): props['margin-'+side] = str(float(spacing.get(W+attr)) / 20) + 'pt'
         if spacing.get(W+'line'): props['line-height'] = str(float(spacing.get(W+'line'))/240)
     if pr is not None and pr.find('w:keepNext', NS) is not None: props['break-after'] = 'avoid'
+    if pr is not None and pr.find('w:pageBreakBefore', NS) is not None: props['break-before'] = 'page'
     borders(pr, 'pBdr', props)
     text = ''.join(t.text or '' for t in p.findall('.//w:t', NS))
     heading = re.match(r'^\d+\. ', text)
@@ -69,13 +71,14 @@ def paragraph(p):
             if child.tag == W+'t': content += html.escape(child.text or '')
             elif child.tag == W+'br': content += '<br />'
             elif child.tag == W+'tab': content += '&#9;'
+            elif child.tag == W+'instrText' and (child.text or '').strip() == 'PAGE': content += '<span class="source-page-number"></span>'
             elif child.tag == W+'drawing':
                 extent = child.find('.//wp:extent', NS)
                 image = {'display': 'inline-block'}
                 if extent is not None:
                     image['width'] = str(int(extent.get('cx'))/9525) + 'px'
                     image['height'] = str(int(extent.get('cy'))/9525) + 'px'
-                content += '<img class="'+cls(image)+'" src="__CONTRACT_LOGO__" alt="AgenticMyze" />'
+                content += '<img class="'+cls(image)+'" src="'+current_logo+'" alt="AgenticMyze" />'
         classes = cls(rs)
         if value(rp, 'w:highlight') == 'yellow': classes += ' source-variable'
         chunks.append(f'<span class="{classes}">{content}</span>')
@@ -111,9 +114,18 @@ def table(t):
         result += '</tr>'
     return result+'</tbody></table>'
 
-files = {'full':'AgenticMyze_Student_Enrollment_Agreement_Full_Payment.docx', 'plans':'AgenticMyze_Student_Enrollment_Agreement_Payment_Plans.docx', 'growth':'AgenticMyze_Student_Agreement_Growth_Catalyst.docx', 'business':'AgenticMyze_Student_Agreement_Business_Catalyst.docx'}
+files = {
+    'full': 'AgenticMyze_Student_Enrollment_Agreement_Full_Payment.docx',
+    'plans': 'AgenticMyze_Student_Enrollment_Agreement_Payment_Plans.docx',
+    'growth': 'AgenticMyze_Student_Agreement_Growth_Catalyst.docx',
+    'growth-full': 'AgenticMyze_Student_Agreement_Growth_Catalyst_Full_Payment.docx',
+    'business': 'AgenticMyze_Student_Agreement_Business_Catalyst.docx',
+    'business-full': 'AgenticMyze_Student_Agreement_Business_Catalyst_Full_Payment.docx',
+    'business-plans': 'AgenticMyze_Student_Agreement_Business_Catalyst_Payment_Plans.docx',
+}
 documents = {}
 for key, filename in files.items():
+    current_logo = '__CONTRACT_LOGO_WORDMARK__' if key in ('growth-full', 'business-full', 'business-plans') else '__CONTRACT_LOGO__'
     with zipfile.ZipFile(Path(sys.argv[1])/filename) as archive:
         body = ET.fromstring(archive.read('word/document.xml')).find('w:body', NS)
         content = ''.join(paragraph(el) if el.tag == W+'p' else table(el) if el.tag == W+'tbl' else '' for el in body)
@@ -124,4 +136,4 @@ for key, filename in files.items():
 css = '/* Source DOCX formatting; regenerate with scripts/import-contract-documents.py. */\n.contract-doc {\n'+''.join(f'  --{name}: {val};\n' for name,val in colors.items())+'}\n'
 css += '\n'.join('.contract-doc .'+name+' {'+key+'}' for key,name in styles.items())+'\n'
 (ROOT/'src/contract-documents.css').write_text(css)
-print('Imported all four documents:', {k: len(v) for k,v in documents.items()})
+print('Imported source documents:', {k: len(v) for k,v in documents.items()})

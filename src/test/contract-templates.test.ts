@@ -1,16 +1,21 @@
 import { describe, expect, it } from "vitest";
-import { TEMPLATES, isUnlocked, contractTitle } from "@/lib/contract-templates";
+import { TEMPLATE_LIST, TEMPLATES, contractTitle } from "@/lib/contract-templates";
 
-describe("template locking", () => {
-  it("keeps Catalyst templates locked before 10 contracts", () => {
-    expect(isUnlocked(TEMPLATES.growth, 9)).toBe(false);
-    expect(isUnlocked(TEMPLATES.business, 9)).toBe(false);
+describe("template access", () => {
+  it("offers all six current agreements without a contract-count limit", () => {
+    expect(TEMPLATE_LIST.map((template) => template.id)).toEqual([
+      "full",
+      "plans",
+      "growth",
+      "growth-full",
+      "business-full",
+      "business-plans",
+    ]);
+    expect(TEMPLATE_LIST.every((template) => !template.legacy)).toBe(true);
   });
-  it("unlocks Catalyst templates at 10 contracts", () => {
-    expect(isUnlocked(TEMPLATES.growth, 10)).toBe(true);
-  });
-  it("standard templates are always open", () => {
-    expect(isUnlocked(TEMPLATES.full, 0)).toBe(true);
+  it("keeps the original Business Catalyst document available for existing agreements", () => {
+    expect(TEMPLATES.business.legacy).toBe(true);
+    expect(TEMPLATES.business.price).toBe("Rs 59,999");
   });
   it("names saved agreements after the student", () => {
     expect(contractTitle("Ali Khan")).toBe("Agreement between AgenticMyze and Ali Khan");

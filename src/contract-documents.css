@@ -13,6 +13,8 @@
   --source-ink-92400e: #92400E;
   --source-ink-dcfce7: #DCFCE7;
   --source-ink-166534: #166534;
+  --source-ink-f3f4f6: #F3F4F6;
+  --source-ink-d1d5db: #D1D5DB;
 }
 .contract-doc .source-style-0 {width:15.564202%}
 .contract-doc .source-style-1 {width:84.435798%}
@@ -77,3 +79,13 @@
 .contract-doc .source-style-60 {color:var(--source-ink-166534);font-size:9.5pt;font-weight:700}
 .contract-doc .source-style-61 {background-color:var(--source-ink-1b3a6b);border-bottom:0.5pt solid var(--source-ink-bfdbfe);border-left:0.5pt solid var(--source-ink-bfdbfe);border-right:0.5pt solid var(--source-ink-bfdbfe);border-top:0.5pt solid var(--source-ink-bfdbfe);padding-bottom:3.0pt;padding-left:7.0pt;padding-right:7.0pt;padding-top:3.0pt}
 .contract-doc .source-style-62 {margin:0;margin-bottom:0.0pt;margin-top:3.0pt;min-height:1em}
+.contract-doc .source-style-63 {width:23.346304%}
+.contract-doc .source-style-64 {width:76.653696%}
+.contract-doc .source-style-65 {display:inline-block;height:46.0px;width:130.0px}
+.contract-doc .source-style-66 {background-color:var(--source-ink-f3f4f6);border-bottom:0.5pt solid var(--source-ink-d1d5db);border-left:0.5pt solid var(--source-ink-d1d5db);border-right:0.5pt solid var(--source-ink-d1d5db);border-top:0.5pt solid var(--source-ink-d1d5db);padding-bottom:3.0pt;padding-left:7.0pt;padding-right:7.0pt;padding-top:3.0pt}
+.contract-doc .source-style-67 {background-color:var(--source-ink-ffffff);border-bottom:0.5pt solid var(--source-ink-d1d5db);border-left:0.5pt solid var(--source-ink-d1d5db);border-right:0.5pt solid var(--source-ink-d1d5db);border-top:0.5pt solid var(--source-ink-d1d5db);padding-bottom:3.0pt;padding-left:7.0pt;padding-right:7.0pt;padding-top:3.0pt}
+.contract-doc .source-style-68 {background-color:var(--source-ink-1b3a6b);border-bottom:0.5pt solid var(--source-ink-d1d5db);border-left:0.5pt solid var(--source-ink-d1d5db);border-right:0.5pt solid var(--source-ink-d1d5db);border-top:0.5pt solid var(--source-ink-d1d5db);padding-bottom:3.5pt;padding-left:7.0pt;padding-right:7.0pt;padding-top:3.5pt}
+.contract-doc .source-style-69 {background-color:var(--source-ink-1b3a6b);border-bottom:0.5pt solid var(--source-ink-d1d5db);border-left:0.5pt solid var(--source-ink-d1d5db);border-right:0.5pt solid var(--source-ink-d1d5db);border-top:0.5pt solid var(--source-ink-d1d5db);padding-bottom:3.0pt;padding-left:7.0pt;padding-right:7.0pt;padding-top:3.0pt}
+.contract-doc .source-style-70 {break-before:page;margin:0;margin-bottom:0.0pt;margin-top:0.0pt;min-height:1em}
+.contract-doc .source-style-71 {background-color:var(--source-ink-f3f4f6);border-bottom:0.5pt solid var(--source-ink-2563eb);border-left:0.5pt solid var(--source-ink-2563eb);border-right:0.5pt solid var(--source-ink-2563eb);border-top:0.5pt solid var(--source-ink-2563eb);padding-bottom:6.0pt;padding-left:12.5pt;padding-right:11.5pt;padding-top:6.0pt}
+.contract-doc .source-style-72 {display:inline-block;height:39.0px;width:110.0px}

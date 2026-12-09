@@ -9,6 +9,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Checkbox } from "@/components/ui/checkbox";
 import { ContractDocument } from "@/components/ContractDocument";
+import { WorkspaceHeader } from "@/components/WorkspaceHeader";
 import { getContractByToken, signContract } from "@/lib/contracts.functions";
 import { isTemplateId } from "@/lib/contract-templates";
 
@@ -51,19 +52,23 @@ function SignPage() {
   const canSign = accepted && oath && name.trim().length >= 2;
 
   return (
-    <div className="min-h-screen bg-muted pb-72">
-      <div className="bg-hero px-6 py-6 text-center text-primary-foreground">
-        <p className="text-xs font-semibold tracking-[0.3em] opacity-80">AGENTIC MYZE</p>
-        <h1 className="text-2xl font-black">{c.title}</h1>
-      </div>
-      <div className="p-4 sm:p-8">
-        <ContractDocument template={c.template} fields={c.fields} signedName={c.signed_name} signedAt={c.signed_at} highlight={false} />
-      </div>
+    <div className="min-h-screen bg-background pb-80">
+      <WorkspaceHeader publicView />
+      <main className="mx-auto max-w-5xl px-4 py-8 sm:px-8 sm:py-10">
+        <div className="mb-6">
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-primary">Student agreement</p>
+          <h1 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">{c.title}</h1>
+          <p className="mt-2 text-sm text-muted-foreground">Review the original document, accept the terms and sign below.</p>
+        </div>
+        <div className="overflow-hidden rounded-2xl border bg-muted p-3 sm:p-5">
+          <ContractDocument template={c.template} fields={c.fields} signedName={c.signed_name} signedAt={c.signed_at} />
+        </div>
+      </main>
       <div className="fixed inset-x-0 bottom-0 border-t bg-card shadow-doc">
         <div className="mx-auto max-w-3xl p-5">
           {signed ? (
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <p className="flex items-center gap-2 font-semibold text-primary"><CheckCircle2 className="size-5" /> Signed by {c.signed_name} on {c.signed_at ? new Date(c.signed_at).toLocaleString() : ""}</p>
+              <p className="flex items-center gap-2 text-sm font-medium text-primary"><CheckCircle2 className="size-5" /> Signed by {c.signed_name} on {c.signed_at ? new Date(c.signed_at).toLocaleString() : ""}</p>
               <Button variant="outline" onClick={() => window.print()}><Download className="size-4" /> Download PDF</Button>
             </div>
           ) : (

@@ -1,26 +1,27 @@
-import { createFileRoute, Link, notFound, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useRef, useState } from "react";
 import { z } from "zod";
 import { toast } from "sonner";
-import { ArrowLeft, Download, Save, Send, Sparkles, Upload, Copy, Mail } from "lucide-react";
+import { ArrowLeft, CheckCircle2, Copy, Download, Mail, Save, Send, Sparkles, Upload } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { ContractDocument } from "@/components/ContractDocument";
-import { TEMPLATES, isTemplateId, isUnlocked, contractTitle } from "@/lib/contract-templates";
-import { extractInvoice, getContract, getStats, saveContract, sendContract } from "@/lib/contracts.functions";
+import { WorkspaceHeader } from "@/components/WorkspaceHeader";
+import { TEMPLATES, isTemplateId, contractTitle } from "@/lib/contract-templates";
+import { extractInvoice, getContract, saveContract, sendContract } from "@/lib/contracts.functions";
 
 export const Route = createFileRoute("/new/$template")({
   validateSearch: z.object({ id: z.string().optional(), payment: z.string().optional() }),
   loaderDeps: ({ search }) => ({ id: search.id }),
   loader: async ({ params, deps }) => {
-    if (!isTemplateId(params.template)) throw notFound();
-    const [stats, existing] = await Promise.all([getStats(), deps.id ? getContract({ data: { id: deps.id } }) : Promise.resolve(null)]);
-    return { template: params.template, count: stats.count, existing };
+    if (!isTemplateId(params.template)) throw new Error("Template not found");
+    const existing = deps.id ? await getContract({ data: { id: deps.id } }) : null;
+    return { template: params.template, existing };
   },
   head: () => ({
     meta: [
@@ -33,14 +34,12 @@ export const Route = createFileRoute("/new/$template")({
     ],
   }),
   errorComponent: () => <div className="p-10 text-center">Couldn't load this agreement. <Link to="/" className="text-primary underline">Go back</Link></div>,
-  notFoundComponent: () => <div className="p-10 text-center">Template not found. <Link to="/" className="text-primary underline">Go back</Link></div>,
   component: Editor,
 });
 
 function Editor() {
-  const { template, count, existing } = Route.useLoaderData();
+  const { template, existing } = Route.useLoaderData();
   const t = TEMPLATES[template];
-  const navigate = useNavigate();
   const qc = useQueryClient();
   const [fields, setFields] = useState<Record<string, string>>(existing?.fields ?? { SigningDate: new Date().toISOString().slice(0, 10) });
   const [id, setId] = useState<string | undefined>(existing?.id);
@@ -48,10 +47,6 @@ function Editor() {
   const [sent, setSent] = useState<{ link: string; emailed: boolean } | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
   const signed = existing?.status === "signed";
-
-  useEffect(() => {
-    if (!existing && !isUnlocked(t, count)) navigate({ to: "/" });
-  }, [existing, t, count, navigate]);
 
   const save = useServerFn(saveContract);
   const send = useServerFn(sendContract);
@@ -92,51 +87,64 @@ function Editor() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col lg:h-screen lg:flex-row">
-      <aside className="flex w-full shrink-0 flex-col border-r bg-card lg:w-[380px]">
-        <div className="border-b p-5">
-          <Link to="/" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-primary"><ArrowLeft className="size-4" /> All templates</Link>
-          <h1 className="mt-2 text-xl font-black">{t.name}</h1>
-          <p className="text-sm text-muted-foreground">{signed ? "Signed — read only" : "Fill the highlighted boxes"}</p>
+    <div className="min-h-screen bg-background">
+      <WorkspaceHeader />
+      <main className="mx-auto max-w-[1440px] px-5 py-7 sm:px-8 sm:py-9">
+        <Link to="/" className="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-primary"><ArrowLeft className="size-4" /> Contract Generator</Link>
+        <div className="mt-5 flex flex-wrap items-start justify-between gap-3">
+          <div>
+            <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{t.name}</h1>
+            <p className="mt-1.5 text-sm text-muted-foreground">{t.subtitle}</p>
+          </div>
+          {signed && <span className="inline-flex items-center gap-1.5 rounded-full bg-accent px-3 py-1.5 text-sm font-medium text-accent-foreground"><CheckCircle2 className="size-4" /> Signed</span>}
         </div>
-        <div className="flex-1 space-y-4 overflow-y-auto p-5">
-          {!signed && (
-            <button
-              onClick={() => fileRef.current?.click()}
-              disabled={aiM.isPending}
-              className="flex w-full items-center gap-3 rounded-lg border-2 border-dashed border-primary/40 bg-accent p-4 text-left transition hover:border-primary"
-            >
-              <span className="flex size-10 shrink-0 items-center justify-center rounded-md bg-primary text-primary-foreground">
-                {aiM.isPending ? <Sparkles className="size-5 animate-pulse" /> : <Upload className="size-5" />}
-              </span>
-              <span className="min-w-0">
-                <span className="block font-semibold text-accent-foreground">{aiM.isPending ? "AI is reading the invoice…" : "Upload invoice — AI fills it"}</span>
-                <span className="text-xs text-muted-foreground">Photo or screenshot (JPG/PNG)</span>
-              </span>
-              <input ref={fileRef} type="file" accept="image/*" hidden onChange={(e) => { onFile(e.target.files?.[0]); e.target.value = ""; }} />
-            </button>
-          )}
-          {t.fields.map((f) => (
-            <div key={f.key} className="space-y-1.5">
-              <Label htmlFor={f.key}>{f.label}</Label>
-              {f.type === "textarea" ? (
-                <Textarea id={f.key} disabled={signed} placeholder={f.placeholder} value={fields[f.key] ?? ""} onChange={(e) => setFields({ ...fields, [f.key]: e.target.value })} />
-              ) : (
-                <Input id={f.key} disabled={signed} type={f.type === "date" ? "date" : "text"} placeholder={f.placeholder} value={fields[f.key] ?? ""} onChange={(e) => setFields({ ...fields, [f.key]: e.target.value })} />
-              )}
-            </div>
-          ))}
-        </div>
-        <div className="grid grid-cols-3 gap-2 border-t p-4">
-          <Button variant="outline" onClick={() => saveM.mutate()} disabled={signed || saveM.isPending}><Save className="size-4" /> Save</Button>
-          <Button variant="outline" onClick={() => window.print()}><Download className="size-4" /> PDF</Button>
-          <Button onClick={() => { setSent(null); setSendOpen(true); }} disabled={signed}><Send className="size-4" /> Send</Button>
-        </div>
-      </aside>
 
-      <main className="flex-1 overflow-y-auto bg-muted p-4 sm:p-8">
-        <p className="mb-3 text-center text-xs text-muted-foreground">{contractTitle(fields["StudentName"] ?? "")}</p>
-        <ContractDocument template={template} fields={fields} signedName={existing?.signed_name ?? null} signedAt={existing?.signed_at ?? null} />
+        <div className="mt-7 grid items-start gap-6 lg:grid-cols-[370px_minmax(0,1fr)]">
+          <section className="rounded-2xl border bg-card" aria-labelledby="contract-details">
+            <div className="border-b px-5 py-4">
+              <h2 id="contract-details" className="font-semibold">Contract Details</h2>
+              <p className="mt-1 text-sm text-muted-foreground">{signed ? "This signed agreement is read only." : "Fill in the student and program details."}</p>
+            </div>
+            <div className="space-y-4 p-5">
+              {!signed && (
+                <button
+                  onClick={() => fileRef.current?.click()}
+                  disabled={aiM.isPending}
+                  className="flex w-full items-center justify-center gap-2 rounded-lg border border-dashed border-primary/40 bg-accent px-4 py-3 text-sm font-medium text-accent-foreground transition-colors hover:border-primary"
+                >
+                  {aiM.isPending ? <Sparkles className="size-4 animate-pulse" /> : <Upload className="size-4" />}
+                  {aiM.isPending ? "Reading invoice…" : "Fill from invoice"}
+                  <input ref={fileRef} type="file" accept="image/*" hidden onChange={(e) => { onFile(e.target.files?.[0]); e.target.value = ""; }} />
+                </button>
+              )}
+              {t.fields.map((f) => (
+                <div key={f.key} className="space-y-1.5">
+                  <Label htmlFor={f.key} className="text-xs font-medium text-muted-foreground">{f.label}</Label>
+                  {f.type === "textarea" ? (
+                    <Textarea id={f.key} disabled={signed} placeholder={f.placeholder} value={fields[f.key] ?? ""} onChange={(e) => setFields({ ...fields, [f.key]: e.target.value })} className="min-h-20 resize-y bg-card" />
+                  ) : (
+                    <Input id={f.key} disabled={signed} type={f.type === "date" ? "date" : "text"} placeholder={f.placeholder} value={fields[f.key] ?? ""} onChange={(e) => setFields({ ...fields, [f.key]: e.target.value })} className="bg-card" />
+                  )}
+                </div>
+              ))}
+            </div>
+            <div className="grid grid-cols-3 gap-2 border-t p-4">
+              <Button variant="outline" onClick={() => saveM.mutate()} disabled={signed || saveM.isPending}><Save className="size-4" /> Save</Button>
+              <Button variant="outline" onClick={() => window.print()}><Download className="size-4" /> PDF</Button>
+              <Button onClick={() => { setSent(null); setSendOpen(true); }} disabled={signed}><Send className="size-4" /> Send</Button>
+            </div>
+          </section>
+
+          <section className="min-w-0 overflow-hidden rounded-2xl border bg-muted" aria-labelledby="live-preview">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b bg-card px-5 py-4">
+              <div><h2 id="live-preview" className="text-sm font-semibold">Live preview</h2><p className="mt-1 text-xs text-muted-foreground">{contractTitle(fields["StudentName"] ?? "")}</p></div>
+              <span className="text-xs text-muted-foreground">Original document</span>
+            </div>
+            <div className="overflow-x-auto p-3 sm:p-5">
+              <ContractDocument template={template} fields={fields} signedName={existing?.signed_name ?? null} signedAt={existing?.signed_at ?? null} />
+            </div>
+          </section>
+        </div>
       </main>
 
       <SendDialog open={sendOpen} onOpenChange={setSendOpen} initialName={fields["StudentName"] ?? ""} initialEmail={fields["StudentEmail"] ?? ""} pending={sendM.isPending} sent={sent} onSend={(v) => sendM.mutate(v)} />

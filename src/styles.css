@@ -115,8 +115,8 @@
   --sidebar-ring: oklch(0.5 0.12 160);
 }
 
-@utility shadow-doc { box-shadow: 0 20px 50px -20px color-mix(in oklab, var(--primary) 25%, transparent), 0 2px 6px oklch(0 0 0 / 6%); }
-@utility bg-hero { background: linear-gradient(135deg, var(--primary), var(--primary-glow)); }
+@utility shadow-doc { box-shadow: 0 4px 18px oklch(0 0 0 / 7%); }
+@utility bg-hero { background: var(--primary); }
 
 /* The agreement keeps the uploaded Word document's typography and colors. */
 .contract-doc {
@@ -138,6 +138,8 @@
 .contract-doc .source-signature { white-space: pre-wrap; }
 .contract-doc .source-signature:empty { display: none; }
 .contract-doc .source-page-footer { margin-top: 18pt; }
+.contract-doc .source-page-number::after { content: "1"; }
+.contract-print-footer { display: none; }
 @media (max-width: 600px) {
   .contract-doc { padding: 28px 20px; }
 }
@@ -150,6 +152,10 @@
   .bg-highlight { background: transparent !important; }
   .contract-doc { width: 100%; font-family: Arial, sans-serif; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   .contract-doc .source-variable { background: var(--source-ink-ffff00); }
+  .contract-doc:not(.contract-print-footer) > .source-page-footer { display: none; }
+  .contract-doc.contract-print-footer { display: block; position: absolute; right: 0; bottom: auto; left: 0; width: 100%; max-width: none; margin: 0; padding: 0; background: transparent; box-shadow: none; }
+  .contract-print-footer .source-page-footer { position: static; margin: 0; }
+  .contract-print-footer .source-page-number::after { content: none; }
 }
 
 @layer base {
