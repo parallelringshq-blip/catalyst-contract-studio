@@ -1,0 +1,2435 @@
+{
+ "full": {
+  "source": "AgenticMyze_Student_Enrollment_Agreement_Full_Payment.docx",
+  "pdf": "/__l5e/assets-v1/de982ea6-e025-4c05-a69f-08b8cb754cda/full.pdf",
+  "pages": [
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/5645f481-8edd-4dbc-9386-fa5b9a630bb3/full-1.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/4f28f3df-53dc-46d7-ae9e-dbc404726c27/full-2.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/4b9eea27-b7f0-4346-9f33-bff6b8469b56/full-3.png"
+   }
+  ],
+  "slots": [
+   {
+    "page": 0,
+    "x0": 232.7,
+    "x1": 379.47,
+    "top": 146.0,
+    "bottom": 157.1,
+    "baseline": 154.5,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date of Signing: ",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#2563eb",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#2563eb",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 306.08,
+    "maxWidth": 510.93,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 173.55,
+    "x1": 291.95,
+    "top": 200.51,
+    "bottom": 212.11,
+    "baseline": 209.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": " between:",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 387.4,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 80.5,
+    "x1": 378.7,
+    "top": 241.61,
+    "bottom": 253.21,
+    "baseline": 250.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "StudentName",
+      "raw": "{{StudentName}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": ", residing in ",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "StudentAddress",
+      "raw": "{{StudentAddress}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": " (the \"Student\").",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 480.45,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 286.03,
+    "top": 315.75,
+    "bottom": 326.85,
+    "baseline": 324.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "PackageName",
+      "raw": "{{PackageName}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 267.54,
+    "top": 333.15,
+    "bottom": 344.25,
+    "baseline": 341.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "TotalPrice",
+      "raw": "{{TotalPrice}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 299.71,
+    "top": 367.95,
+    "bottom": 379.05,
+    "baseline": 376.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "ProgramDuration",
+      "raw": "{{ProgramDuration}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 290.23,
+    "top": 385.35,
+    "bottom": 396.45,
+    "baseline": 393.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "BatchStartDate",
+      "raw": "{{BatchStartDate}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 299.72,
+    "top": 402.75,
+    "bottom": 413.85,
+    "baseline": 411.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "GuaranteeDetails",
+      "raw": "{{GuaranteeDetails}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 1,
+    "x0": 244.95,
+    "x1": 346.72,
+    "top": 56.26,
+    "bottom": 67.86,
+    "baseline": 65.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "GuaranteeDetails",
+      "raw": "{{GuaranteeDetails}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": ".",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 316.0,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 2,
+    "x0": 404.0,
+    "x1": 477.16,
+    "top": 229.1,
+    "bottom": 239.7,
+    "baseline": 237.0,
+    "align": "center",
+    "segments": [
+     {
+      "key": "StudentName",
+      "raw": "{{StudentName}}",
+      "font": "bold",
+      "size": 9.0,
+      "color": "#1b3a6b",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 440.58,
+    "maxWidth": 241.94,
+    "bg": "#ffffff",
+    "student": true
+   },
+   {
+    "page": 2,
+    "x0": 130.8,
+    "x1": 212.37,
+    "top": 248.49,
+    "bottom": 258.09,
+    "baseline": 255.5,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date: ",
+      "font": "regular",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 171.59,
+    "maxWidth": 244.97,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 2,
+    "x0": 399.8,
+    "x1": 481.37,
+    "top": 248.49,
+    "bottom": 258.09,
+    "baseline": 255.5,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date: ",
+      "font": "regular",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 440.59,
+    "maxWidth": 241.93,
+    "bg": "#ffffff",
+    "student": true
+   }
+  ],
+  "signature": {
+   "page": 2,
+   "x0": 404.5,
+   "x1": 476.45,
+   "y": 228.6
+  }
+ },
+ "plans": {
+  "source": "AgenticMyze_Student_Enrollment_Agreement_Payment_Plans.docx",
+  "pdf": "/__l5e/assets-v1/cfbc1096-d1e7-40e6-b73b-3d16cba36293/plans.pdf",
+  "pages": [
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/33d27721-8176-40f3-af13-0cc95b06031a/plans-1.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/4cf4350c-c261-4f22-9cc9-09abf5fe4b07/plans-2.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/89d8f44b-c637-4ecc-bb12-7a2f28a8ab5b/plans-3.png"
+   }
+  ],
+  "slots": [
+   {
+    "page": 0,
+    "x0": 232.7,
+    "x1": 379.47,
+    "top": 146.0,
+    "bottom": 157.1,
+    "baseline": 154.5,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date of Signing: ",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#2563eb",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#2563eb",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 306.08,
+    "maxWidth": 510.93,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 173.55,
+    "x1": 291.95,
+    "top": 200.51,
+    "bottom": 212.11,
+    "baseline": 209.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": " between:",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 387.4,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 80.5,
+    "x1": 378.7,
+    "top": 241.61,
+    "bottom": 253.21,
+    "baseline": 250.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "StudentName",
+      "raw": "{{StudentName}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": ", residing in ",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "StudentAddress",
+      "raw": "{{StudentAddress}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": " (the \"Student\").",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 480.45,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 286.03,
+    "top": 315.75,
+    "bottom": 326.85,
+    "baseline": 324.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "PackageName",
+      "raw": "{{PackageName}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 267.54,
+    "top": 333.15,
+    "bottom": 344.25,
+    "baseline": 341.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "TotalPrice",
+      "raw": "{{TotalPrice}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 281.27,
+    "top": 350.55,
+    "bottom": 361.65,
+    "baseline": 359.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "PaymentPlan",
+      "raw": "{{PaymentPlan}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 307.61,
+    "top": 367.95,
+    "bottom": 379.05,
+    "baseline": 376.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "InstallmentAmount",
+      "raw": "{{InstallmentAmount}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 323.45,
+    "top": 385.35,
+    "bottom": 396.45,
+    "baseline": 393.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "NumberOfInstallments",
+      "raw": "{{NumberOfInstallments}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 315.55,
+    "top": 402.75,
+    "bottom": 413.85,
+    "baseline": 411.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "InstallmentDueDates",
+      "raw": "{{InstallmentDueDates}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 299.71,
+    "top": 420.15,
+    "bottom": 431.25,
+    "baseline": 428.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "ProgramDuration",
+      "raw": "{{ProgramDuration}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 290.23,
+    "top": 437.55,
+    "bottom": 448.65,
+    "baseline": 446.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "BatchStartDate",
+      "raw": "{{BatchStartDate}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 299.72,
+    "top": 454.95,
+    "bottom": 466.05,
+    "baseline": 463.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "GuaranteeDetails",
+      "raw": "{{GuaranteeDetails}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 1,
+    "x0": 244.95,
+    "x1": 346.72,
+    "top": 107.01,
+    "bottom": 118.61,
+    "baseline": 115.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "GuaranteeDetails",
+      "raw": "{{GuaranteeDetails}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": ".",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 316.0,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 2,
+    "x0": 404.0,
+    "x1": 477.16,
+    "top": 229.1,
+    "bottom": 239.7,
+    "baseline": 237.0,
+    "align": "center",
+    "segments": [
+     {
+      "key": "StudentName",
+      "raw": "{{StudentName}}",
+      "font": "bold",
+      "size": 9.0,
+      "color": "#1b3a6b",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 440.58,
+    "maxWidth": 241.94,
+    "bg": "#ffffff",
+    "student": true
+   },
+   {
+    "page": 2,
+    "x0": 130.8,
+    "x1": 212.37,
+    "top": 248.49,
+    "bottom": 258.09,
+    "baseline": 255.5,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date: ",
+      "font": "regular",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 171.59,
+    "maxWidth": 244.97,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 2,
+    "x0": 399.8,
+    "x1": 481.37,
+    "top": 248.49,
+    "bottom": 258.09,
+    "baseline": 255.5,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date: ",
+      "font": "regular",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 440.59,
+    "maxWidth": 241.93,
+    "bg": "#ffffff",
+    "student": true
+   }
+  ],
+  "signature": {
+   "page": 2,
+   "x0": 404.5,
+   "x1": 476.45,
+   "y": 228.6
+  }
+ },
+ "growth": {
+  "source": "AgenticMyze_Student_Agreement_Growth_Catalyst.docx",
+  "pdf": "/__l5e/assets-v1/bfe039c6-8865-472c-9f0a-6b0a3a8149b2/growth.pdf",
+  "pages": [
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/188eda34-232c-4ad0-86ad-8c761a70b9c2/growth-1.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/b01d1ec6-a0e8-444e-a967-cbc8cfd14f47/growth-2.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/79f47bdb-c6bb-40a1-b25f-e6760d1f2708/growth-3.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/635035dd-2ebe-4461-a933-282ac8253656/growth-4.png"
+   }
+  ],
+  "slots": [
+   {
+    "page": 0,
+    "x0": 232.7,
+    "x1": 379.47,
+    "top": 146.0,
+    "bottom": 157.1,
+    "baseline": 154.5,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date of Signing: ",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#2563eb",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#2563eb",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 306.08,
+    "maxWidth": 510.93,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 173.55,
+    "x1": 291.95,
+    "top": 211.46,
+    "bottom": 223.06,
+    "baseline": 220.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": " between:",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 387.4,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 80.5,
+    "x1": 378.7,
+    "top": 252.56,
+    "bottom": 264.16,
+    "baseline": 261.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "StudentName",
+      "raw": "{{StudentName}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": ", residing in ",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "StudentAddress",
+      "raw": "{{StudentAddress}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": " (the \"Student\").",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 480.45,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 281.27,
+    "top": 361.5,
+    "bottom": 372.6,
+    "baseline": 370.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "PaymentPlan",
+      "raw": "{{PaymentPlan}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 307.61,
+    "top": 378.9,
+    "bottom": 390.0,
+    "baseline": 387.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "InstallmentAmount",
+      "raw": "{{InstallmentAmount}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 323.45,
+    "top": 396.3,
+    "bottom": 407.4,
+    "baseline": 404.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "NumberOfInstallments",
+      "raw": "{{NumberOfInstallments}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 315.55,
+    "top": 413.7,
+    "bottom": 424.8,
+    "baseline": 422.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "InstallmentDueDates",
+      "raw": "{{InstallmentDueDates}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 299.71,
+    "top": 431.1,
+    "bottom": 442.2,
+    "baseline": 439.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "ProgramDuration",
+      "raw": "{{ProgramDuration}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 290.23,
+    "top": 448.5,
+    "bottom": 459.6,
+    "baseline": 457.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "BatchStartDate",
+      "raw": "{{BatchStartDate}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 247.5,
+    "top": 465.9,
+    "bottom": 477.0,
+    "baseline": 474.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "Niche",
+      "raw": "{{Niche}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 333.44,
+    "top": 483.3,
+    "bottom": 494.4,
+    "baseline": 491.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "ClientAcquisitionMethod",
+      "raw": "{{ClientAcquisitionMethod}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 299.72,
+    "top": 500.7,
+    "bottom": 511.8,
+    "baseline": 509.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "GuaranteeDetails",
+      "raw": "{{GuaranteeDetails}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 1,
+    "x0": 226.05,
+    "x1": 327.82,
+    "top": 434.91,
+    "bottom": 446.51,
+    "baseline": 443.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "GuaranteeDetails",
+      "raw": "{{GuaranteeDetails}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": ".",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 334.9,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 2,
+    "x0": 404.0,
+    "x1": 477.16,
+    "top": 710.3,
+    "bottom": 720.9,
+    "baseline": 718.0,
+    "align": "center",
+    "segments": [
+     {
+      "key": "StudentName",
+      "raw": "{{StudentName}}",
+      "font": "bold",
+      "size": 9.0,
+      "color": "#1b3a6b",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 440.58,
+    "maxWidth": 241.94,
+    "bg": "#ffffff",
+    "student": true
+   },
+   {
+    "page": 2,
+    "x0": 130.8,
+    "x1": 212.37,
+    "top": 729.69,
+    "bottom": 739.29,
+    "baseline": 737.0,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date: ",
+      "font": "regular",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 171.59,
+    "maxWidth": 244.97,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 2,
+    "x0": 399.8,
+    "x1": 481.37,
+    "top": 729.69,
+    "bottom": 739.29,
+    "baseline": 737.0,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date: ",
+      "font": "regular",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 440.59,
+    "maxWidth": 241.93,
+    "bg": "#ffffff",
+    "student": true
+   }
+  ],
+  "signature": {
+   "page": 2,
+   "x0": 404.5,
+   "x1": 476.45,
+   "y": 709.8
+  }
+ },
+ "growth-full": {
+  "source": "AgenticMyze_Student_Agreement_Growth_Catalyst_Full_Payment.docx",
+  "pdf": "/__l5e/assets-v1/3524a09d-bf3b-467b-96b9-923bf0234a96/growth-full.pdf",
+  "pages": [
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/aefe6b1a-c548-48db-8aa8-429431d4ae49/growth-full-1.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/03661073-73b8-4d46-bd56-f3ded2c3860a/growth-full-2.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/92b4d4d9-cbc3-4373-97a2-c6f7e3c0e799/growth-full-3.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/c360f452-4b6d-43f3-b33c-bef4badcf380/growth-full-4.png"
+   }
+  ],
+  "slots": [
+   {
+    "page": 0,
+    "x0": 232.7,
+    "x1": 379.4,
+    "top": 140.75,
+    "bottom": 151.85,
+    "baseline": 149.0,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date of Signing: ",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#2563eb",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#2563eb",
+      "bg": "#ffffff"
+     }
+    ],
+    "cx": 306.05,
+    "maxWidth": 511.0,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 173.55,
+    "x1": 291.95,
+    "top": 182.31,
+    "bottom": 193.91,
+    "baseline": 191.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "text": " between:",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 387.4,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 80.5,
+    "x1": 378.7,
+    "top": 223.41,
+    "bottom": 235.01,
+    "baseline": 232.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "StudentName",
+      "raw": "{{StudentName}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "text": ", residing in ",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "StudentAddress",
+      "raw": "{{StudentAddress}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "text": " (the \"Student\").",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 480.45,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 299.71,
+    "top": 349.75,
+    "bottom": 360.85,
+    "baseline": 358.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "ProgramDuration",
+      "raw": "{{ProgramDuration}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 3,
+    "x0": 404.0,
+    "x1": 477.16,
+    "top": 351.3,
+    "bottom": 361.9,
+    "baseline": 359.0,
+    "align": "center",
+    "segments": [
+     {
+      "key": "StudentName",
+      "raw": "{{StudentName}}",
+      "font": "bold",
+      "size": 9.0,
+      "color": "#1b3a6b",
+      "bg": "#ffffff"
+     }
+    ],
+    "cx": 440.58,
+    "maxWidth": 241.94,
+    "bg": "#ffffff",
+    "student": true
+   },
+   {
+    "page": 3,
+    "x0": 130.8,
+    "x1": 212.37,
+    "top": 370.69,
+    "bottom": 380.29,
+    "baseline": 378.0,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date: ",
+      "font": "regular",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     }
+    ],
+    "cx": 171.59,
+    "maxWidth": 244.97,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 3,
+    "x0": 399.8,
+    "x1": 481.37,
+    "top": 370.69,
+    "bottom": 380.29,
+    "baseline": 378.0,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date: ",
+      "font": "regular",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     }
+    ],
+    "cx": 440.59,
+    "maxWidth": 241.93,
+    "bg": "#ffffff",
+    "student": true
+   }
+  ],
+  "signature": {
+   "page": 3,
+   "x0": 323.4,
+   "x1": 557.55,
+   "y": 347.9
+  }
+ },
+ "business": {
+  "source": "AgenticMyze_Student_Agreement_Business_Catalyst.docx",
+  "pdf": "/__l5e/assets-v1/985bdf45-a0d5-4123-92d8-010eeb342627/business.pdf",
+  "pages": [
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/80fc8599-30d5-4f3c-9c4b-5ec0a239e6a3/business-1.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/7347e1ff-a022-4ab4-b1c4-d5fcd957ea5c/business-2.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/aef7742f-2408-4855-bb05-549e0e3d87ef/business-3.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/e763916f-379b-4968-b04f-244ac40344f0/business-4.png"
+   }
+  ],
+  "slots": [
+   {
+    "page": 0,
+    "x0": 232.7,
+    "x1": 379.47,
+    "top": 146.0,
+    "bottom": 157.1,
+    "baseline": 154.5,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date of Signing: ",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#2563eb",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#2563eb",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 306.08,
+    "maxWidth": 510.93,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 173.55,
+    "x1": 291.95,
+    "top": 211.46,
+    "bottom": 223.06,
+    "baseline": 220.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": " between:",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 387.4,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 80.5,
+    "x1": 378.7,
+    "top": 252.56,
+    "bottom": 264.16,
+    "baseline": 261.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "StudentName",
+      "raw": "{{StudentName}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": ", residing in ",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "StudentAddress",
+      "raw": "{{StudentAddress}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": " (the \"Student\").",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 480.45,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 281.27,
+    "top": 361.5,
+    "bottom": 372.6,
+    "baseline": 370.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "PaymentPlan",
+      "raw": "{{PaymentPlan}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 307.61,
+    "top": 378.9,
+    "bottom": 390.0,
+    "baseline": 387.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "InstallmentAmount",
+      "raw": "{{InstallmentAmount}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 323.45,
+    "top": 396.3,
+    "bottom": 407.4,
+    "baseline": 404.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "NumberOfInstallments",
+      "raw": "{{NumberOfInstallments}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 315.55,
+    "top": 413.7,
+    "bottom": 424.8,
+    "baseline": 422.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "InstallmentDueDates",
+      "raw": "{{InstallmentDueDates}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 299.71,
+    "top": 431.1,
+    "bottom": 442.2,
+    "baseline": 439.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "ProgramDuration",
+      "raw": "{{ProgramDuration}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 290.23,
+    "top": 448.5,
+    "bottom": 459.6,
+    "baseline": 457.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "BatchStartDate",
+      "raw": "{{BatchStartDate}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 247.5,
+    "top": 465.9,
+    "bottom": 477.0,
+    "baseline": 474.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "Niche",
+      "raw": "{{Niche}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 333.44,
+    "top": 483.3,
+    "bottom": 494.4,
+    "baseline": 491.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "ClientAcquisitionMethod",
+      "raw": "{{ClientAcquisitionMethod}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 299.72,
+    "top": 500.7,
+    "bottom": 511.8,
+    "baseline": 509.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "GuaranteeDetails",
+      "raw": "{{GuaranteeDetails}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#e8edf5"
+   },
+   {
+    "page": 1,
+    "x0": 226.05,
+    "x1": 327.82,
+    "top": 452.31,
+    "bottom": 463.91,
+    "baseline": 461.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "GuaranteeDetails",
+      "raw": "{{GuaranteeDetails}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffff00"
+     },
+     {
+      "text": ".",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 334.9,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 2,
+    "x0": 404.0,
+    "x1": 477.16,
+    "top": 710.3,
+    "bottom": 720.9,
+    "baseline": 718.0,
+    "align": "center",
+    "segments": [
+     {
+      "key": "StudentName",
+      "raw": "{{StudentName}}",
+      "font": "bold",
+      "size": 9.0,
+      "color": "#1b3a6b",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 440.58,
+    "maxWidth": 241.94,
+    "bg": "#ffffff",
+    "student": true
+   },
+   {
+    "page": 2,
+    "x0": 130.8,
+    "x1": 212.37,
+    "top": 729.69,
+    "bottom": 739.29,
+    "baseline": 737.0,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date: ",
+      "font": "regular",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 171.59,
+    "maxWidth": 244.97,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 2,
+    "x0": 399.8,
+    "x1": 481.37,
+    "top": 729.69,
+    "bottom": 739.29,
+    "baseline": 737.0,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date: ",
+      "font": "regular",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffff00"
+     }
+    ],
+    "cx": 440.59,
+    "maxWidth": 241.93,
+    "bg": "#ffffff",
+    "student": true
+   }
+  ],
+  "signature": {
+   "page": 2,
+   "x0": 404.5,
+   "x1": 476.45,
+   "y": 709.8
+  }
+ },
+ "business-full": {
+  "source": "AgenticMyze_Student_Agreement_Business_Catalyst_Full_Payment.docx",
+  "pdf": "/__l5e/assets-v1/4e63470b-812f-455f-80c8-86d753c5b572/business-full.pdf",
+  "pages": [
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/21beb3ac-6ec8-4c60-a444-5395c47697ce/business-full-1.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/516b91d4-c1e9-4e25-b8fb-5ce9d3845922/business-full-2.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/013cd2a4-f4ed-42ed-a43f-6fa07f3c134d/business-full-3.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/60055972-ac7b-4b91-a2d2-5ccc638ff83d/business-full-4.png"
+   }
+  ],
+  "slots": [
+   {
+    "page": 0,
+    "x0": 232.7,
+    "x1": 379.4,
+    "top": 140.75,
+    "bottom": 151.85,
+    "baseline": 149.0,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date of Signing: ",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#2563eb",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#2563eb",
+      "bg": "#ffffff"
+     }
+    ],
+    "cx": 306.05,
+    "maxWidth": 511.0,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 173.55,
+    "x1": 291.95,
+    "top": 182.31,
+    "bottom": 193.91,
+    "baseline": 191.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "text": " between:",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 387.4,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 80.5,
+    "x1": 378.7,
+    "top": 223.41,
+    "bottom": 235.01,
+    "baseline": 232.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "StudentName",
+      "raw": "{{StudentName}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "text": ", residing in ",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "StudentAddress",
+      "raw": "{{StudentAddress}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "text": " (the \"Student\").",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 480.45,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 299.71,
+    "top": 349.75,
+    "bottom": 360.85,
+    "baseline": 358.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "ProgramDuration",
+      "raw": "{{ProgramDuration}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 3,
+    "x0": 404.0,
+    "x1": 477.16,
+    "top": 351.3,
+    "bottom": 361.9,
+    "baseline": 359.0,
+    "align": "center",
+    "segments": [
+     {
+      "key": "StudentName",
+      "raw": "{{StudentName}}",
+      "font": "bold",
+      "size": 9.0,
+      "color": "#1b3a6b",
+      "bg": "#ffffff"
+     }
+    ],
+    "cx": 440.58,
+    "maxWidth": 241.94,
+    "bg": "#ffffff",
+    "student": true
+   },
+   {
+    "page": 3,
+    "x0": 130.8,
+    "x1": 212.37,
+    "top": 370.69,
+    "bottom": 380.29,
+    "baseline": 378.0,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date: ",
+      "font": "regular",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     }
+    ],
+    "cx": 171.59,
+    "maxWidth": 244.97,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 3,
+    "x0": 399.8,
+    "x1": 481.37,
+    "top": 370.69,
+    "bottom": 380.29,
+    "baseline": 378.0,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date: ",
+      "font": "regular",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     }
+    ],
+    "cx": 440.59,
+    "maxWidth": 241.93,
+    "bg": "#ffffff",
+    "student": true
+   }
+  ],
+  "signature": {
+   "page": 3,
+   "x0": 323.4,
+   "x1": 557.55,
+   "y": 347.9
+  }
+ },
+ "business-plans": {
+  "source": "AgenticMyze_Student_Agreement_Business_Catalyst_Payment_Plans.docx",
+  "pdf": "/__l5e/assets-v1/ef140312-1b9a-4ea1-8daf-92fd3f3fd8b2/business-plans.pdf",
+  "pages": [
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/e2377672-815e-41a7-b721-63dc06128465/business-plans-1.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/0c5c8e23-ec7b-4a31-a12e-9cec780728b7/business-plans-2.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/6ad3e81c-b8e7-4506-8563-63913fad581d/business-plans-3.png"
+   },
+   {
+    "width": 612.0,
+    "height": 792.0,
+    "image": "/__l5e/assets-v1/4ded2705-6e8c-4fc2-ad75-2a1b5875bdba/business-plans-4.png"
+   }
+  ],
+  "slots": [
+   {
+    "page": 0,
+    "x0": 232.7,
+    "x1": 379.4,
+    "top": 140.75,
+    "bottom": 151.85,
+    "baseline": 149.0,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date of Signing: ",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#2563eb",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#2563eb",
+      "bg": "#ffffff"
+     }
+    ],
+    "cx": 306.05,
+    "maxWidth": 511.0,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 173.55,
+    "x1": 291.95,
+    "top": 182.31,
+    "bottom": 193.91,
+    "baseline": 191.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "text": " between:",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 387.4,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 80.5,
+    "x1": 378.7,
+    "top": 223.41,
+    "bottom": 235.01,
+    "baseline": 232.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "StudentName",
+      "raw": "{{StudentName}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "text": ", residing in ",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "StudentAddress",
+      "raw": "{{StudentAddress}}",
+      "font": "bold",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     },
+     {
+      "text": " (the \"Student\").",
+      "font": "regular",
+      "size": 10.0,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 480.45,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 281.27,
+    "top": 332.35,
+    "bottom": 343.45,
+    "baseline": 340.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "PaymentPlan",
+      "raw": "{{PaymentPlan}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#f3f4f6"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#f3f4f6"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 307.61,
+    "top": 349.75,
+    "bottom": 360.85,
+    "baseline": 358.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "InstallmentAmount",
+      "raw": "{{InstallmentAmount}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 323.45,
+    "top": 367.15,
+    "bottom": 378.25,
+    "baseline": 375.5,
+    "align": "left",
+    "segments": [
+     {
+      "key": "NumberOfInstallments",
+      "raw": "{{NumberOfInstallments}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#f3f4f6"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#f3f4f6"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 315.55,
+    "top": 384.55,
+    "bottom": 395.65,
+    "baseline": 393.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "InstallmentDueDates",
+      "raw": "{{InstallmentDueDates}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#ffffff"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 0,
+    "x0": 205.7,
+    "x1": 299.71,
+    "top": 401.95,
+    "bottom": 413.05,
+    "baseline": 410.0,
+    "align": "left",
+    "segments": [
+     {
+      "key": "ProgramDuration",
+      "raw": "{{ProgramDuration}}",
+      "font": "bold",
+      "size": 9.5,
+      "color": "#1e293b",
+      "bg": "#f3f4f6"
+     }
+    ],
+    "maxWidth": 352.95,
+    "bg": "#f3f4f6"
+   },
+   {
+    "page": 3,
+    "x0": 404.0,
+    "x1": 477.16,
+    "top": 351.3,
+    "bottom": 361.9,
+    "baseline": 359.0,
+    "align": "center",
+    "segments": [
+     {
+      "key": "StudentName",
+      "raw": "{{StudentName}}",
+      "font": "bold",
+      "size": 9.0,
+      "color": "#1b3a6b",
+      "bg": "#ffffff"
+     }
+    ],
+    "cx": 440.58,
+    "maxWidth": 241.94,
+    "bg": "#ffffff",
+    "student": true
+   },
+   {
+    "page": 3,
+    "x0": 130.8,
+    "x1": 212.37,
+    "top": 370.69,
+    "bottom": 380.29,
+    "baseline": 378.0,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date: ",
+      "font": "regular",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     }
+    ],
+    "cx": 171.59,
+    "maxWidth": 244.97,
+    "bg": "#ffffff"
+   },
+   {
+    "page": 3,
+    "x0": 399.8,
+    "x1": 481.37,
+    "top": 370.69,
+    "bottom": 380.29,
+    "baseline": 378.0,
+    "align": "center",
+    "segments": [
+     {
+      "text": "Date: ",
+      "font": "regular",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     },
+     {
+      "key": "SigningDate",
+      "raw": "{{SigningDate}}",
+      "font": "bold",
+      "size": 8.0,
+      "color": "#64748b",
+      "bg": "#ffffff"
+     }
+    ],
+    "cx": 440.59,
+    "maxWidth": 241.93,
+    "bg": "#ffffff",
+    "student": true
+   }
+  ],
+  "signature": {
+   "page": 3,
+   "x0": 323.4,
+   "x1": 557.55,
+   "y": 347.9
+  }
+ }
+}
